@@ -1,0 +1,125 @@
+.card {
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: 2rem 2rem 1.75rem;
+  border-radius: 20px;
+  background: linear-gradient(165deg, var(--dark-slate-mid) 0%, var(--surface) 100%);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.35) inset,
+    0 24px 48px rgba(0, 0, 0, 0.45),
+    0 0 60px rgba(30, 144, 255, 0.08);
+}
+
+.intro {
+  margin: 0 0 1.75rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.name {
+  margin: 0;
+  font-size: clamp(1.65rem, 4vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.role {
+  margin: 0.35rem 0 1.75rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--cyan-glow);
+}
+
+.list {
+  list-style: none;
+  margin: 0 0 1.75rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.95rem;
+}
+
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+  margin-top: 0.12rem;
+  color: var(--electric);
+  opacity: 0.95;
+}
+
+.iconSm {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex-shrink: 0;
+}
+
+.lineLink {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(30, 144, 255, 0.35);
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.lineLink:hover {
+  color: var(--cyan-glow);
+  border-bottom-color: var(--cyan-glow);
+}
+
+.lineText {
+  color: var(--text-secondary);
+}
+
+.copyBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+  background: var(--gradient-blue-cyan);
+  box-shadow:
+    0 4px 24px rgba(30, 144, 255, 0.35),
+    var(--shadow-glow-cyan);
+  transition: filter 0.15s ease, transform 0.1s ease;
+}
+
+.copyBtn:hover {
+  filter: brightness(1.07);
+}
+
+.copyBtn:active {
+  transform: scale(0.99);
+}
+
+.copyBtn:focus-visible {
+  outline: 2px solid var(--cyan-glow);
+  outline-offset: 3px;
+}
+
+.copyHint {
+  margin: 0.85rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  text-align: center;
+}
